@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NestEgg — Household Budget Planner</title>
+<meta name="description" content="NestEgg is a household budget planner for one family: a monthly dashboard, category budgets, transactions, bills, savings goals and a 50/30/20 planner, all working offline in the browser.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232e7d4f'/%3E%3Ccircle cx='16' cy='19' r='8' fill='%23f2b705'/%3E%3Crect x='14' y='4' width='4' height='9' rx='2' fill='%23f2b705'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#/">Nest<span>Egg</span></a>
+    <nav aria-label="Main navigation">
+      <a href="#/">Dashboard</a>
+      <a href="#/budgets">Budgets</a>
+      <a href="#/transactions">Transactions</a>
+      <a href="#/bills">Bills</a>
+      <a href="#/goals">Goals</a>
+      <a href="#/planner">Planner</a>
+      <a href="#/reports">Reports</a>
+      <a href="#/guide">Guide</a>
+    </nav>
+    <p class="tagline">Every dollar has a job</p>
+  </div>
+</header>
+<main id="view" aria-live="polite">
+  <section class="hero">
+    <h1>November, planned to the dollar.</h1>
+    <p class="lede">NestEgg is loading the Alvarez household budget&hellip;</p>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p>NestEgg — an original household budget planner. Figures are the Alvarez household&rsquo;s November 2026 plan, kept on this device only; nothing leaves the browser.</p>
+    <p><a href="#/guide">How the 50/30/20 rule works</a> &middot; <a href="#/reports">See the month in charts</a></p>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
